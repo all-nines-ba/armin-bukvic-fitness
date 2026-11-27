@@ -58,12 +58,11 @@ ime i kontakt službenika]
 - **Šta:** tvoji odgovori u upitniku: san, posao, privatni život, zdravlje, sport, iskustvo s treninzima,
   prehrana, tjelesni izgled, ciljevi i napomene. Dio odgovora su podaci o zdravlju, na primjer o
   bolestima, lijekovima, povredama, alergijama i probavnim problemima.
-- **Zašto:** da ti Armin prilagodi trening program i plan prehrane[PREPORUKA: „, i da nagradi
-  klijenta koji te je preporučio“].
+- **Zašto:** da ti Armin prilagodi trening program i plan prehrane.
 - **Osnov:** tvoja izričita saglasnost (član 8. stav (1) tačka a) i član 11. stav (2) tačka a) Zakona).
   Više u tački 3.
 - Upitnik nije obavezan. Ako ne pristaneš, upitnik ostaje zatvoren, a sve ostalo u aplikaciji radi kao i
-  do sada. [ODBIJANJE: „Armin te i dalje može trenirati.“ ili šta odbijanje znači za treniranje]
+  do sada. Armin te i dalje može trenirati.
 
 ### 2.3 Mjerenja i slike napretka
 
@@ -186,8 +185,7 @@ Time se podaci prenose iz BiH u Italiju i u SAD:
 
 ## 6. Koliko dugo čuvamo podatke
 
-- Sve podatke iz tačke 2 čuvamo dok imaš račun. [ROK NAKON KRAJA SARADNJE: „Ako ne trebaš račun,
-  brišemo ga … nakon kraja posljednje članarine.“]
+- Sve podatke iz tačke 2 čuvamo dok imaš račun. Ako ga sam ne obrišeš, brišemo ga 12 mjeseci nakon kraja tvoje posljednje članarine.
 - Odgovore iz upitnika čuvamo dok ne obrišeš račun. [DO POVLAČENJA: „ili dok ne povučeš saglasnost“,
   kad server to podržava (pitanje B4)]
 - Oznaku telefona čuvamo dok se ne odjaviš s tog telefona ili dok Expo ne javi da više ne važi.
@@ -243,8 +241,7 @@ obavijestit ćemo te pisanim putem bez odgađanja (član 36.).
 
 ## 9. Maloljetnici
 
-[DOBNA GRANICA: na primjer „Aplikacija je namijenjena osobama starijim od 16 godina.“, ili kako se
-dobija saglasnost roditelja]
+Aplikacija je namijenjena osobama od 18 godina i starijim. Armin ne trenira maloljetnike.
 
 ## 10. Kontakt
 
