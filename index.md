@@ -7,12 +7,15 @@ lang: bs
 
 **Aplikacija Armin Bukvić Fitness**
 
-Posljednja izmjena: 28.11.2026.
+Posljednja izmjena: 21.12.2026.
 
 ## 1. Uvod
 
 Aplikaciju Armin Bukvić Fitness vodi trener Armin Bukvić. Tvoja privatnost nam je važna, a ova politika
 objašnjava koje podatke prikupljamo, zašto ih koristimo i kako ih štitimo.
+
+Aplikaciju može preuzeti i u njoj se registrovati svaka osoba od 18 godina ili starija. Klijent postaješ kad
+te trener pozove ili kad prihvati tvoj zahtjev.
 
 ## 2. Podaci koje prikupljamo
 
@@ -35,10 +38,16 @@ Prikupljamo i čuvamo ove podatke:
 Napomena: ime i prezime, e-mail, datum rođenja i spol su obavezni, jer bez njih ne možemo napraviti račun ni
 prilagoditi ti trening i prehranu. Broj telefona i profilna slika nisu obavezni.
 
+**Ako te trener nije pozvao:** tvojom registracijom šalješ treneru zahtjev za saradnju. Dok ga ne prihvati,
+čuvamo samo podatke iz registracije: ime i prezime, e-mail adresu, datum rođenja, spol, broj telefona ako ga
+upišeš i oznaku telefona za obavijesti. Upitnik, mjere, slike i sedmični pregled možeš unositi tek kad
+trener prihvati zahtjev.
+
 ## 3. Kako koristimo tvoje podatke
 
 Podatke koristimo da:
 
+- odgovorimo na tvoj zahtjev za saradnju i da ti se trener javi,
 - vodimo tvoje članarine i termine,
 - pratimo tvoj napredak kroz mjere, slike i sedmične preglede,
 - ti Armin napravi trening program i plan prehrane prema tvojim godinama, spolu, zdravlju i ciljevima,
@@ -62,6 +71,9 @@ koristimo standardne mjere zaštite da niko neovlašten ne dođe do njih.
 Podatke čuvamo dok imaš račun. Ako ga sam ne obrišeš, brišemo ga 12 mjeseci nakon kraja tvoje posljednje
 članarine.
 
+Ako si poslao zahtjev, a trener ga ne prihvati, tvoj račun i podatke brišemo kad trener odbije zahtjev, a
+najkasnije 90 dana nakon registracije.
+
 ## 6. Dijeljenje podataka
 
 U aplikaciji tvoje podatke vidi samo Armin, tvoj trener. Drugi klijenti ih ne vide. Ne prodajemo tvoje
@@ -80,7 +92,8 @@ Oni tvoje podatke koriste samo za rad aplikacije.
 Imaš pravo tražiti brisanje svog računa i svih podataka. Kad se račun obriše, svi tvoji podaci se trajno
 uklanjaju iz naše baze, uključujući slike. Brisanje se ne može poništiti.
 
-**U aplikaciji:** Profil, „Obriši račun“, pa „Da, obriši račun“.
+**U aplikaciji:** Profil, „Obriši račun“, pa „Da, obriši račun“. Dok čekaš odgovor na zahtjev, „Obriši
+račun“ je na ekranu „Zahtjev je poslan“.
 
 **E-mailom:** pošalji poruku na arminbukvicfitness@gmail.com s adresom kojom se prijavljuješ. Račun
 brišemo najkasnije u roku od 30 dana.
@@ -95,7 +108,7 @@ Imaš pravo da:
 - povučeš saglasnost za upitnik,
 - podneseš prigovor Agenciji za zaštitu ličnih podataka u BiH (www.azlp.ba).
 
-Aplikacija je namijenjena osobama od 18 godina i starijim.
+Aplikacija je namijenjena osobama od 18 godina i starijim. Pri registraciji provjeravamo datum rođenja.
 
 ## 9. Izmjene ove politike
 
